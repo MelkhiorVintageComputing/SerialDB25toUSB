@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/dolbeau/SPARC/SerialDB25toUSB/SerialDB25toUSB.kicad_sch</source>
+    <date>2026-10-12T16:28:16+0200</date>
+    <tool>Eeschema 9.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>SerialDB25toUSB.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>serial_usb.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69925214-6dc7-4ae2-8f20-0e49c5696ea5</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>330nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL21B474KBFNNNE</field>
+        <field name="Mouser"/>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL21B474KBFNNNE"/>
+      <property name="Mouser" value=""/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a715f2d4-da46-4d52-b51b-818516d9b5af</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>330nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL21B474KBFNNNE</field>
+        <field name="Mouser"/>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL21B474KBFNNNE"/>
+      <property name="Mouser" value=""/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e199b92-4b67-40cc-bc92-9cedd3f7aec3</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>330nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL21B474KBFNNNE</field>
+        <field name="Mouser"/>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL21B474KBFNNNE"/>
+      <property name="Mouser" value=""/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b94fddd-43a3-4ba8-baa4-3cc58413c1f2</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0448c950-04be-4fc1-b7f7-63b494873ff9</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>404bed34-76d9-45e5-bafd-b391e6f30bdc</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>DB25_Pins</value>
+      <footprint>D-DMR025PM-D002:DSUB-25_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm</footprint>
+      <datasheet>~</datasheet>
+      <description>25-pin D-SUB connector, pins (male)</description>
+      <fields>
+        <field name="MPN">D-DMR025PM-D002</field>
+        <field name="Footprint">D-DMR025PM-D002:DSUB-25_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">25-pin D-SUB connector, pins (male)</field>
+      </fields>
+      <libsource lib="Connector" part="DB25_Pins" description="25-pin D-SUB connector, pins (male)"/>
+      <property name="MPN" value="D-DMR025PM-D002"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="DSUB"/>
+      <property name="ki_fp_filters" value="DSUB*Pins*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2364030c-29f5-41e8-b8d7-62c7b0c72678</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>MAX3232</value>
+      <footprint>Package_SO:TSSOP-16_4.4x5mm_P0.65mm</footprint>
+      <datasheet>https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</datasheet>
+      <description>3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</description>
+      <fields>
+        <field name="MPN">SP3232EEY-L/TR  </field>
+        <field name="Footprint">Package_SO:TSSOP-16_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet">https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</field>
+        <field name="Description">3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</field>
+      </fields>
+      <libsource lib="Interface_UART" part="MAX3232" description="3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors"/>
+      <property name="MPN" value="SP3232EEY-L/TR  "/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="rs232 uart transceiver line-driver"/>
+      <property name="ki_fp_filters" value="SOIC*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>252ca28d-f324-4269-8924-0b5ab2fa8c4f</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>00000000-0000-0000-0000-000069223aba</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>23c0e163-de6c-4fb7-81b1-d02406a4715f</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>00000000-0000-0000-0000-0000690e004d</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>2aac9d00-819f-4295-8333-1899a55b5fea</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>USB_B_Mini</value>
+      <footprint>D-DMR025PM-D002:675031020</footprint>
+      <fields>
+        <field name="MPN">675031020</field>
+        <field name="Footprint">D-DMR025PM-D002:675031020</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="USB_B_Mini" description="USB Mini Type B connector"/>
+      <property name="MPN" value="675031020"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="connector USB mini"/>
+      <property name="ki_fp_filters" value="USB*Mini*B*"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>00000000-0000-0000-0000-0000690e37b0</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>CH342K</value>
+      <footprint>Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm</footprint>
+      <fields>
+        <field name="MPN">CH340N</field>
+        <field name="Footprint">Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CH342K" part="CH342K" description=""/>
+      <property name="MPN" value="CH340N"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>b42321b2-fb74-419c-a017-1ba1f9c7d00f</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="CH342K" part="CH342K">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">CH342K</field>
+        <field name="Footprint">Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN">CH340N</field>
+      </fields>
+      <pins>
+        <pin num="1" name="UD+" type="bidirectional"/>
+        <pin num="2" name="UD-" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="VDD5" type="power_in"/>
+        <pin num="5" name="TXD1" type="output"/>
+        <pin num="6" name="RXD1" type="input"/>
+        <pin num="7" name="VIO" type="passive"/>
+        <pin num="8" name="TXD0" type="output"/>
+        <pin num="9" name="RXD0" type="input"/>
+        <pin num="10" name="V3" type="passive"/>
+        <pin num="11" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="DB25_Pins">
+      <description>25-pin D-SUB connector, pins (male)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>DSUB*Pins*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DB25_Pins</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">25-pin D-SUB connector, pins (male)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+        <pin num="11" name="11" type="passive"/>
+        <pin num="12" name="12" type="passive"/>
+        <pin num="13" name="13" type="passive"/>
+        <pin num="14" name="P14" type="passive"/>
+        <pin num="15" name="P15" type="passive"/>
+        <pin num="16" name="P16" type="passive"/>
+        <pin num="17" name="P17" type="passive"/>
+        <pin num="18" name="P18" type="passive"/>
+        <pin num="19" name="P19" type="passive"/>
+        <pin num="20" name="P20" type="passive"/>
+        <pin num="21" name="P21" type="passive"/>
+        <pin num="22" name="P22" type="passive"/>
+        <pin num="23" name="P23" type="passive"/>
+        <pin num="24" name="P24" type="passive"/>
+        <pin num="25" name="P25" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="USB_B_Mini">
+      <description>USB Mini Type B connector</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>USB*Mini*B*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_B_Mini</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">USB Mini Type B connector</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="power_out"/>
+        <pin num="2" name="D-" type="bidirectional"/>
+        <pin num="3" name="D+" type="bidirectional"/>
+        <pin num="4" name="ID" type="passive"/>
+        <pin num="5" name="GND" type="power_out"/>
+        <pin num="6" name="Shield" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Interface_UART" part="MAX3232">
+      <description>3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</description>
+      <docs>https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</docs>
+      <footprints>
+        <fp>SOIC*P1.27mm*</fp>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>TSSOP*4.4x5mm*P0.65mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX3232</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</field>
+        <field name="Description">3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</field>
+      </fields>
+      <pins>
+        <pin num="1" name="C1+" type="passive"/>
+        <pin num="2" name="VS+" type="power_out"/>
+        <pin num="3" name="C1-" type="passive"/>
+        <pin num="4" name="C2+" type="passive"/>
+        <pin num="5" name="C2-" type="passive"/>
+        <pin num="6" name="VS-" type="power_out"/>
+        <pin num="7" name="T2OUT" type="output"/>
+        <pin num="8" name="R2IN" type="input"/>
+        <pin num="9" name="R2OUT" type="output"/>
+        <pin num="10" name="T2IN" type="input"/>
+        <pin num="11" name="T1IN" type="input"/>
+        <pin num="12" name="R1OUT" type="output"/>
+        <pin num="13" name="R1IN" type="input"/>
+        <pin num="14" name="T1OUT" type="output"/>
+        <pin num="15" name="GND" type="power_in"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="CH342K">
+      <uri>/home/dolbeau/SPARC/SerialDB25toUSB/CH342K.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>/app/extensions/Library/symbols//Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>/app/extensions/Library/symbols//Device.kicad_sym</uri>
+    </library>
+    <library logical="Interface_UART">
+      <uri>/app/extensions/Library/symbols//Interface_UART.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+5V" class="pwr,Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="VBUS" pintype="power_out"/>
+      <node ref="U1" pin="16" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="VDD5" pintype="power_in"/>
+      <node ref="U2" pin="7" pinfunction="VIO" pintype="passive"/>
+    </net>
+    <net code="2" name="/HOST_RX" class="Default">
+      <node ref="J1" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="R1IN" pintype="input"/>
+    </net>
+    <net code="3" name="/HOST_RX2" class="Default">
+      <node ref="J1" pin="16" pinfunction="P16" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="R2IN" pintype="input"/>
+    </net>
+    <net code="4" name="/HOST_TX" class="Default">
+      <node ref="J1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="T1OUT" pintype="output"/>
+    </net>
+    <net code="5" name="/HOST_TX2" class="Default">
+      <node ref="J1" pin="14" pinfunction="P14" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="T2OUT" pintype="output"/>
+    </net>
+    <net code="6" name="/RX" class="Default">
+      <node ref="U1" pin="12" pinfunction="R1OUT" pintype="output"/>
+      <node ref="U2" pin="9" pinfunction="RXD0" pintype="input"/>
+    </net>
+    <net code="7" name="/RX2" class="Default">
+      <node ref="U1" pin="9" pinfunction="R2OUT" pintype="output"/>
+      <node ref="U2" pin="6" pinfunction="RXD1" pintype="input"/>
+    </net>
+    <net code="8" name="/Serial2USB/USB_D+" class="Default">
+      <node ref="J2" pin="3" pinfunction="D+" pintype="bidirectional"/>
+      <node ref="U2" pin="1" pinfunction="UD+" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/Serial2USB/USB_D-" class="Default">
+      <node ref="J2" pin="2" pinfunction="D-" pintype="bidirectional"/>
+      <node ref="U2" pin="2" pinfunction="UD-" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/TX" class="Default">
+      <node ref="U1" pin="11" pinfunction="T1IN" pintype="input"/>
+      <node ref="U2" pin="8" pinfunction="TXD0" pintype="output"/>
+    </net>
+    <net code="11" name="/TX2" class="Default">
+      <node ref="U1" pin="10" pinfunction="T2IN" pintype="input"/>
+      <node ref="U2" pin="5" pinfunction="TXD1" pintype="output"/>
+    </net>
+    <net code="12" name="GND" class="pwr,Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="7" pinfunction="7" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="GND" pintype="power_out"/>
+      <node ref="U1" pin="15" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="13" name="Net-(U1-C1+)" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="C1+" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(U1-C1-)" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="C1-" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(U1-C2+)" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="C2+" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(U1-C2-)" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="C2-" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(U1-VS+)" class="Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="VS+" pintype="power_out"/>
+    </net>
+    <net code="18" name="Net-(U1-VS-)" class="Default">
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="VS-" pintype="power_out"/>
+    </net>
+    <net code="19" name="Net-(U2-V3)" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="V3" pintype="passive"/>
+    </net>
+    <net code="20" name="unconnected-(J1-P15-Pad15)" class="Default">
+      <node ref="J1" pin="15" pinfunction="P15" pintype="passive"/>
+    </net>
+    <net code="21" name="unconnected-(J1-P17-Pad17)" class="Default">
+      <node ref="J1" pin="17" pinfunction="P17" pintype="passive"/>
+    </net>
+    <net code="22" name="unconnected-(J1-P18-Pad18)" class="Default">
+      <node ref="J1" pin="18" pinfunction="P18" pintype="passive"/>
+    </net>
+    <net code="23" name="unconnected-(J1-P19-Pad19)" class="Default">
+      <node ref="J1" pin="19" pinfunction="P19" pintype="passive"/>
+    </net>
+    <net code="24" name="unconnected-(J1-P20-Pad20)" class="Default">
+      <node ref="J1" pin="20" pinfunction="P20" pintype="passive"/>
+    </net>
+    <net code="25" name="unconnected-(J1-P21-Pad21)" class="Default">
+      <node ref="J1" pin="21" pinfunction="P21" pintype="passive"/>
+    </net>
+    <net code="26" name="unconnected-(J1-P22-Pad22)" class="Default">
+      <node ref="J1" pin="22" pinfunction="P22" pintype="passive"/>
+    </net>
+    <net code="27" name="unconnected-(J1-P23-Pad23)" class="Default">
+      <node ref="J1" pin="23" pinfunction="P23" pintype="passive"/>
+    </net>
+    <net code="28" name="unconnected-(J1-P24-Pad24)" class="Default">
+      <node ref="J1" pin="24" pinfunction="P24" pintype="passive"/>
+    </net>
+    <net code="29" name="unconnected-(J1-P25-Pad25)" class="Default">
+      <node ref="J1" pin="25" pinfunction="P25" pintype="passive"/>
+    </net>
+    <net code="30" name="unconnected-(J1-Pad1)" class="Default">
+      <node ref="J1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="31" name="unconnected-(J1-Pad4)" class="Default">
+      <node ref="J1" pin="4" pinfunction="4" pintype="passive"/>
+    </net>
+    <net code="32" name="unconnected-(J1-Pad5)" class="Default">
+      <node ref="J1" pin="5" pinfunction="5" pintype="passive"/>
+    </net>
+    <net code="33" name="unconnected-(J1-Pad6)" class="Default">
+      <node ref="J1" pin="6" pinfunction="6" pintype="passive"/>
+    </net>
+    <net code="34" name="unconnected-(J1-Pad8)" class="Default">
+      <node ref="J1" pin="8" pinfunction="8" pintype="passive"/>
+    </net>
+    <net code="35" name="unconnected-(J1-Pad9)" class="Default">
+      <node ref="J1" pin="9" pinfunction="9" pintype="passive"/>
+    </net>
+    <net code="36" name="unconnected-(J1-Pad10)" class="Default">
+      <node ref="J1" pin="10" pinfunction="10" pintype="passive"/>
+    </net>
+    <net code="37" name="unconnected-(J1-Pad11)" class="Default">
+      <node ref="J1" pin="11" pinfunction="11" pintype="passive"/>
+    </net>
+    <net code="38" name="unconnected-(J1-Pad12)" class="Default">
+      <node ref="J1" pin="12" pinfunction="12" pintype="passive"/>
+    </net>
+    <net code="39" name="unconnected-(J1-Pad13)" class="Default">
+      <node ref="J1" pin="13" pinfunction="13" pintype="passive"/>
+    </net>
+    <net code="40" name="unconnected-(J2-ID-Pad4)" class="Default">
+      <node ref="J2" pin="4" pinfunction="ID" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J2-Shield-Pad6)" class="Default">
+      <node ref="J2" pin="6" pinfunction="Shield" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>
