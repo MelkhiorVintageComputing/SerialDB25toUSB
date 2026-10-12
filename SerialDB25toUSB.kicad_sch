@@ -13,8 +13,8 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "J"
-				(at 0 34.29 0)
+			(property "Reference" "J1"
+				(at 5.5301 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -22,14 +22,14 @@
 				)
 			)
 			(property "Value" "DB25_Pins"
-				(at 0 -34.925 0)
+				(at 7.9544 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "D-DMR025PM-D002:DSUB-25_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -49,6 +49,15 @@
 			)
 			(property "Description" "25-pin D-SUB connector, pins (male)"
 				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "D-DMR025PM-D002"
+				(at 0 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1107,6 +1116,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 27.94 180)
+					(length 2.54)
+					(name "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2601,6 +2628,28 @@
 	)
 	(global_label "Shield"
 		(shape input)
+		(at 95.25 45.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5a73374f-e941-43a3-9476-ee3c6fd28f1f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.3987 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Shield"
+		(shape input)
 		(at 118.11 21.59 90)
 		(fields_autoplaced yes)
 		(effects
@@ -3091,6 +3140,9 @@
 		)
 		(pin "3"
 			(uuid "33fb93f9-e7ff-4549-b401-9067069cbf78")
+		)
+		(pin "SH"
+			(uuid "42484ce3-0000-48c1-806b-edbe5e4c1b6b")
 		)
 		(instances
 			(project ""

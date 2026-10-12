@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/dolbeau/SPARC/SerialDB25toUSB/SerialDB25toUSB.kicad_sch</source>
-    <date>2026-10-12T18:00:58+0200</date>
+    <date>2026-10-12T18:09:36+0200</date>
     <tool>Eeschema 9.0.7</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -492,11 +492,12 @@
         <fp>DSUB*Pins*</fp>
       </footprints>
       <fields>
-        <field name="Reference">J</field>
+        <field name="Reference">J1</field>
         <field name="Value">DB25_Pins</field>
-        <field name="Footprint"/>
+        <field name="Footprint">D-DMR025PM-D002:DSUB-25_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm</field>
         <field name="Datasheet">~</field>
         <field name="Description">25-pin D-SUB connector, pins (male)</field>
+        <field name="MPN">D-DMR025PM-D002</field>
       </fields>
       <pins>
         <pin num="1" name="1" type="passive"/>
@@ -524,6 +525,7 @@
         <pin num="23" name="P23" type="passive"/>
         <pin num="24" name="P24" type="passive"/>
         <pin num="25" name="P25" type="passive"/>
+        <pin num="SH" name="SH" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="Connector" part="USB_B_Mini">
@@ -634,7 +636,7 @@
     </library>
   </libraries>
   <nets>
-    <net code="1" name="+5V" class="pwr,Default">
+    <net code="1" name="+5V" class="Default">
       <node ref="C10" pin="1" pintype="passive"/>
       <node ref="C5" pin="1" pintype="passive"/>
       <node ref="C6" pin="1" pintype="passive"/>
@@ -685,7 +687,7 @@
       <node ref="U1" pin="10" pinfunction="T2IN" pintype="input"/>
       <node ref="U2" pin="5" pinfunction="TXD1" pintype="output"/>
     </net>
-    <net code="12" name="GND" class="pwr,Default">
+    <net code="12" name="GND" class="Default">
       <node ref="C10" pin="2" pintype="passive"/>
       <node ref="C11" pin="2" pintype="passive"/>
       <node ref="C3" pin="1" pintype="passive"/>
@@ -749,6 +751,7 @@
     </net>
     <net code="24" name="Shield" class="Default">
       <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SH" pintype="passive"/>
       <node ref="J2" pin="6" pinfunction="Shield" pintype="passive"/>
       <node ref="R1" pin="1" pintype="passive"/>
     </net>
