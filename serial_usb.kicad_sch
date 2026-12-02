@@ -771,7 +771,625 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
+		(symbol "Power_Protection:SRV05-4"
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -5.08 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "SRV05-4"
+				(at 2.54 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 17.78 -11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "ESD protection diodes"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SRV05-4_0_0"
+				(rectangle
+					(start -5.715 6.477)
+					(end 5.715 -6.604)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -6.604) (xy -3.175 6.477)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 6.477) (xy 3.175 -6.604)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SRV05-4_0_1"
+				(polyline
+					(pts
+						(xy -7.747 2.54) (xy -3.175 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -7.62 10.16)
+					(end 7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy -5.715 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -5.715 -2.54)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -6.35 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 3.81) (xy -6.35 3.81) (xy -5.715 5.08) (xy -5.08 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -3.81) (xy -6.35 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -5.08) (xy -6.35 -5.08) (xy -5.715 -3.81) (xy -5.08 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 6.477)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -3.175 2.54)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -3.175 -6.604)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -3.81 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 3.81) (xy -3.81 3.81) (xy -3.175 5.08) (xy -2.54 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -3.81 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.08) (xy -3.81 -5.08) (xy -3.175 -3.81) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 10.16) (xy 0 -10.16)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 6.477)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0 -6.604)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0.889) (xy -0.635 0.889) (xy -0.635 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.381) (xy -0.635 -0.381) (xy 0 0.889) (xy 0.635 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 6.477)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.175 -2.54)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.175 -6.604)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 3.81) (xy 2.54 3.81) (xy 3.175 5.08) (xy 3.81 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -3.81) (xy 2.54 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -5.08) (xy 2.54 -5.08) (xy 3.175 -3.81) (xy 3.81 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 5.715 2.54)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 5.08) (xy 5.08 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 3.81) (xy 5.08 3.81) (xy 5.715 5.08) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 -3.81) (xy 5.08 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 -5.08) (xy 5.08 -5.08) (xy 5.715 -3.81) (xy 6.35 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 5.715 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SRV05-4_1_1"
+				(pin passive line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "IO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -2.54 0)
+					(length 5.08)
+					(name "IO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "VN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 2.54 180)
+					(length 5.08)
+					(name "IO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -2.54 180)
+					(length 5.08)
+					(name "IO4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
 			(power)
 			(pin_numbers
 				(hide yes)
@@ -792,7 +1410,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "+5V"
+			(property "Value" "+3V3"
 				(at 0 3.556 0)
 				(effects
 					(font
@@ -818,7 +1436,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
 				(at 0 0 0)
 				(effects
 					(font
@@ -836,7 +1454,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "+5V_0_1"
+			(symbol "+3V3_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -874,7 +1492,7 @@
 					)
 				)
 			)
-			(symbol "+5V_1_1"
+			(symbol "+3V3_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -998,7 +1616,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "5V mode"
+	(text "VBus mode"
 		(exclude_from_sim no)
 		(at 40.386 20.828 0)
 		(effects
@@ -1009,20 +1627,28 @@
 		(uuid "453b3555-5a09-44bb-8637-678d5ffc7026")
 	)
 	(junction
-		(at 53.34 21.59)
+		(at 55.88 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "72a70a5f-f215-4698-bdba-73cb5b67d439")
+		(uuid "9f28468b-bb45-4573-9d6b-5f160589f100")
 	)
 	(junction
-		(at 59.69 21.59)
+		(at 55.88 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a2ac9ec0-ae70-406b-9274-470e41596fcf")
+		(uuid "e4d774ae-412b-445b-aa1d-390db622f82f")
+	)
+	(no_connect
+		(at 105.41 49.53)
+		(uuid "6a9256d9-44fd-431b-81e5-f895c595a119")
 	)
 	(no_connect
 		(at 86.36 52.07)
 		(uuid "91cdfa7f-8613-4e95-980f-8cc56e4cbfac")
+	)
+	(no_connect
+		(at 130.81 44.45)
+		(uuid "a830fd30-0c44-4f19-aa46-f0c8a2d6b7a0")
 	)
 	(wire
 		(pts
@@ -1036,26 +1662,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 21.59) (xy 53.34 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13583c90-d518-4036-8edb-976545b871f6")
-	)
-	(wire
-		(pts
-			(xy 59.69 21.59) (xy 66.04 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15bc8e84-98b9-4b91-abe9-12d84dc0af21")
-	)
-	(wire
-		(pts
 			(xy 44.45 21.59) (xy 44.45 34.29)
 		)
 		(stroke
@@ -1063,6 +1669,16 @@
 			(type default)
 		)
 		(uuid "25dd0aee-596f-4d9c-83f8-8d3bfbc5b131")
+	)
+	(wire
+		(pts
+			(xy 60.96 29.21) (xy 55.88 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64832639-8af5-469a-879b-c203867ce907")
 	)
 	(wire
 		(pts
@@ -1076,6 +1692,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 21.59) (xy 60.96 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "844fd645-cc0c-48e2-bea4-28e073ae7e1f")
+	)
+	(wire
+		(pts
 			(xy 46.99 21.59) (xy 46.99 34.29)
 		)
 		(stroke
@@ -1086,7 +1712,17 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 21.59) (xy 53.34 21.59)
+			(xy 46.99 21.59) (xy 49.53 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f98e5e2c-4818-44eb-839f-c9ae8294ee8b")
+	)
+	(wire
+		(pts
+			(xy 53.34 21.59) (xy 55.88 21.59)
 		)
 		(stroke
 			(width 0)
@@ -1103,6 +1739,16 @@
 			(justify left bottom)
 		)
 		(uuid "75ad966c-ce64-4733-9231-e84b78d5b1a9")
+	)
+	(label "USB_D+"
+		(at 105.41 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76bd3246-2520-4b97-bcc4-38a6ca57c2aa")
 	)
 	(label "USB_D-"
 		(at 86.36 49.53 0)
@@ -1123,6 +1769,16 @@
 			(justify right bottom)
 		)
 		(uuid "938481a1-2d31-455c-ab01-2a8ab7539fc9")
+	)
+	(label "USB_D-"
+		(at 130.81 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c58b6ca-0774-4827-abc8-3f66e780a7ba")
 	)
 	(label "USB_D-"
 		(at 36.83 49.53 180)
@@ -1167,6 +1823,17 @@
 		)
 		(uuid "22c1d4c7-c918-44f8-97d7-b46cd25e6438")
 	)
+	(hierarchical_label "VBus"
+		(shape input)
+		(at 46.99 21.59 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27bf0c87-beeb-4302-b2bd-a9ce13c53329")
+	)
 	(hierarchical_label "TXD1"
 		(shape input)
 		(at 57.15 43.18 0)
@@ -1188,6 +1855,17 @@
 			(justify left)
 		)
 		(uuid "6d786367-1bc4-48d4-bede-92859eef97d2")
+	)
+	(hierarchical_label "VBus"
+		(shape input)
+		(at 118.11 34.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "783040b3-3781-481f-a9ed-a05adc7b7e07")
 	)
 	(hierarchical_label "TXD0"
 		(shape input)
@@ -1213,7 +1891,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 59.69 25.4 0)
+		(at 49.53 25.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1221,7 +1899,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000690e004d")
 		(property "Reference" "C9"
-			(at 60.325 22.86 0)
+			(at 50.165 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1229,8 +1907,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 60.325 27.94 0)
+		(property "Value" "100nF 0402"
+			(at 50.165 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1239,7 +1917,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 60.6552 29.21 0)
+			(at 50.4952 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1248,7 +1926,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1256,7 +1934,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1264,7 +1942,7 @@
 			)
 		)
 		(property "MNF1_URL" "www.yageo.com"
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1273,7 +1951,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1282,7 +1960,7 @@
 			)
 		)
 		(property "Mouser" "603-CC603KRX7R8BB104"
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1291,7 +1969,7 @@
 			)
 		)
 		(property "Digikey" "?"
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1300,7 +1978,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1309,7 +1987,7 @@
 			)
 		)
 		(property "Koncar" "?"
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1318,7 +1996,7 @@
 			)
 		)
 		(property "Side" "TB"
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1327,7 +2005,7 @@
 			)
 		)
 		(property "URL" "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"
-			(at 59.69 25.4 0)
+			(at 49.53 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1348,11 +2026,17 @@
 					(unit 1)
 				)
 			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "C7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 29.21 0)
+		(at 49.53 29.21 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1360,7 +2044,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000690e0502")
 		(property "Reference" "#PWR016"
-			(at 59.69 35.56 0)
+			(at 49.53 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1369,7 +2053,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.817 33.6042 0)
+			(at 49.657 33.6042 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1377,7 +2061,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 29.21 0)
+			(at 49.53 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1386,7 +2070,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 29.21 0)
+			(at 49.53 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1395,7 +2079,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 29.21 0)
+			(at 49.53 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1409,6 +2093,12 @@
 			(project ""
 				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -1439,7 +2129,7 @@
 				)
 			)
 		)
-		(property "Footprint" "D-DMR025PM-D002:675031020"
+		(property "Footprint" "Wukong-Sun:675031020"
 			(at 82.55 48.26 0)
 			(effects
 				(font
@@ -1496,6 +2186,12 @@
 			(project ""
 				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1563,19 +2259,25 @@
 					(unit 1)
 				)
 			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 21.59 31.75 0)
+		(at 118.11 59.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "00000000-0000-0000-0000-000069223ab3")
-		(property "Reference" "#PWR011"
-			(at 21.59 38.1 0)
+		(uuid "1b2029c5-021b-4bf5-aa47-cdc2469a4dfb")
+		(property "Reference" "#PWR0102"
+			(at 118.11 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1584,16 +2286,15 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 21.717 35.0012 90)
+			(at 118.237 64.0842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 31.75 0)
+			(at 118.11 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1602,7 +2303,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 31.75 0)
+			(at 118.11 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1611,7 +2312,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 21.59 31.75 0)
+			(at 118.11 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1619,155 +2320,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "33635893-7be8-4cde-98b1-1e35309edebc")
+			(uuid "8b70ed71-c8bd-425f-a4e3-18f4aaabd3bb")
 		)
 		(instances
-			(project ""
+			(project "SerialDB25toUSB"
 				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
-					(reference "#PWR011")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 21.59 27.94 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000069223aba")
-		(property "Reference" "C7"
-			(at 24.511 26.7716 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF"
-			(at 24.511 29.083 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 22.5552 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 21.59 27.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 21.59 27.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL21B105KBFNNNE"
-			(at 21.59 27.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e50556c9-e2e9-490a-be08-96197a69f161")
-		)
-		(pin "2"
-			(uuid "64b63fe7-ceb6-4dd2-b725-2ac58d0a7bfc")
-		)
-		(instances
-			(project ""
-				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 53.34 21.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1f220e17-9f91-4b47-b638-adf8018e8861")
-		(property "Reference" "#PWR015"
-			(at 53.34 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 53.34 17.4569 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 53.34 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "91a444e6-814a-40a5-b412-50e439b1223e")
-		)
-		(instances
-			(project ""
-				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
-					(reference "#PWR015")
+			(project "Wukon-Vintage"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -1791,7 +2355,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 0402"
 			(at 38.735 27.94 0)
 			(effects
 				(font
@@ -1910,11 +2474,17 @@
 					(unit 1)
 				)
 			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "C6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 66.04 25.4 0)
+		(at 55.88 25.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1922,7 +2492,7 @@
 		(dnp no)
 		(uuid "2aac9d00-819f-4295-8333-1899a55b5fea")
 		(property "Reference" "C10"
-			(at 66.675 22.86 0)
+			(at 56.515 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1930,8 +2500,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 66.675 27.94 0)
+		(property "Value" "100nF 0402"
+			(at 56.515 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1940,7 +2510,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 67.0052 29.21 0)
+			(at 56.8452 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1949,7 +2519,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1957,7 +2527,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1965,7 +2535,7 @@
 			)
 		)
 		(property "MNF1_URL" "www.yageo.com"
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1974,7 +2544,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1983,7 +2553,7 @@
 			)
 		)
 		(property "Mouser" "603-CC603KRX7R8BB104"
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1992,7 +2562,7 @@
 			)
 		)
 		(property "Digikey" "?"
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2001,7 +2571,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2010,7 +2580,7 @@
 			)
 		)
 		(property "Koncar" "?"
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2019,7 +2589,7 @@
 			)
 		)
 		(property "Side" "TB"
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2028,7 +2598,7 @@
 			)
 		)
 		(property "URL" "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"
-			(at 66.04 25.4 0)
+			(at 55.88 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2046,6 +2616,12 @@
 			(project "SerialDB25toUSB"
 				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -2113,36 +2689,43 @@
 					(unit 1)
 				)
 			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "#PWR0123")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 66.04 29.21 0)
+		(lib_id "Device:C")
+		(at 60.96 25.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8e22154c-997a-4278-a32f-e7e301a4a239")
-		(property "Reference" "#PWR017"
-			(at 66.04 35.56 0)
+		(uuid "857b15ed-0625-44b7-a9c2-b66eb4a84c00")
+		(property "Reference" "C14"
+			(at 61.595 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 66.167 33.6042 0)
+		(property "Value" "100nF 0402"
+			(at 61.595 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 66.04 29.21 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 61.9252 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2151,7 +2734,145 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 29.21 0)
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MNF1_URL" "www.yageo.com"
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser" "603-CC603KRX7R8BB104"
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey" "?"
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Koncar" "?"
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Side" "TB"
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"
+			(at 60.96 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "59eb3653-9951-44de-b409-85b1c431c2a1")
+		)
+		(pin "2"
+			(uuid "6db14fb3-47f3-498b-bc68-7f0ce350856d")
+		)
+		(instances
+			(project "SerialDB25toUSB"
+				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8e22154c-997a-4278-a32f-e7e301a4a239")
+		(property "Reference" "#PWR017"
+			(at 55.88 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 56.007 33.6042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2160,7 +2881,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 66.04 29.21 0)
+			(at 55.88 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2173,6 +2894,84 @@
 		(instances
 			(project "SerialDB25toUSB"
 				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "#PWR0122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 55.88 21.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "95f09308-9067-44be-9c23-ebe2e5c088a6")
+		(property "Reference" "#PWR0103"
+			(at 55.88 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 55.88 17.4569 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 55.88 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f617c50a-d12a-48fc-8e58-9e8f62ba3856")
+		)
+		(instances
+			(project "SerialDB25toUSB"
+				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
 					(reference "#PWR017")
 					(unit 1)
 				)
@@ -2241,6 +3040,12 @@
 					(unit 1)
 				)
 			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2302,6 +3107,12 @@
 			(project "SerialDB25toUSB"
 				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -2408,20 +3219,44 @@
 					(unit 1)
 				)
 			)
+			(project "Wukong-Sun"
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "U2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 21.59 24.13 0)
+		(lib_id "Power_Protection:SRV05-4")
+		(at 118.11 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d2e51ed8-0d49-48d0-ba0c-6e58d9f081af")
-		(property "Reference" "#PWR010"
-			(at 21.59 27.94 0)
+		(uuid "c5523267-01c7-454b-8143-082ede5c29bc")
+		(property "Reference" "U3"
+			(at 121.2281 32.6855 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SRV05-4"
+			(at 121.2281 35.1098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 135.89 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2429,16 +3264,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 21.59 19.9969 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 21.59 24.13 0)
+		(property "Datasheet" "http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF"
+			(at 118.11 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2446,8 +3273,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 21.59 24.13 0)
+		(property "Description" "ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"
+			(at 118.11 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2455,22 +3282,43 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 21.59 24.13 0)
+		(property "MPN" "SRV05-4-P-T7"
+			(at 118.11 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
+		)
+		(pin "6"
+			(uuid "0b11a292-9ddd-49a7-b69e-88ed5e212e78")
+		)
+		(pin "4"
+			(uuid "b630d086-292b-4e4c-b3a6-c256f7302322")
+		)
+		(pin "5"
+			(uuid "03463eec-6a21-4901-8d6a-317752907f1f")
+		)
+		(pin "3"
+			(uuid "c0899c23-f676-4ea0-9079-8cec36259943")
 		)
 		(pin "1"
-			(uuid "bace7503-a21c-4148-b661-caa794aaffab")
+			(uuid "8b4f2c6b-24c8-48bb-bc56-605bf4cee91d")
+		)
+		(pin "2"
+			(uuid "5e34f4c1-72b3-40f7-be8d-53101a52dfe2")
 		)
 		(instances
 			(project "SerialDB25toUSB"
 				(path "/8e57ede9-d821-4e7c-bb33-b014565382be/6289888a-60c5-4a7b-89f0-adafc2e08977"
-					(reference "#PWR010")
+					(reference "U3")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/a02a7c69-c390-4b9b-9e1b-7e3a2e7008b2/00000000-0000-0000-0000-0000690dbe18"
+					(reference "U6")
 					(unit 1)
 				)
 			)
