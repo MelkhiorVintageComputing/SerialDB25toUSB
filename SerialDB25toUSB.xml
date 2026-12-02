@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/dolbeau/SPARC/SerialDB25toUSB/SerialDB25toUSB.kicad_sch</source>
-    <date>2026-10-12T18:09:36+0200</date>
+    <date>2026-12-03T09:37:23+0100</date>
     <tool>Eeschema 9.0.7</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -252,6 +252,24 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>8ca50f1d-1ff7-443f-b9ba-929a0739c909</tstamps>
     </comp>
+    <comp ref="C12">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="SerialDB25toUSB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d2cd4ee-2f80-4bae-8050-66788dcd1016</tstamps>
+    </comp>
     <comp ref="J1">
       <value>DB25_Pins</value>
       <footprint>D-DMR025PM-D002:DSUB-25_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm</footprint>
@@ -312,26 +330,8 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>252ca28d-f324-4269-8924-0b5ab2fa8c4f</tstamps>
     </comp>
-    <comp ref="C7">
-      <value>1uF</value>
-      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
-      <fields>
-        <field name="MPN">CL21B105KBFNNNE</field>
-        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="CL21B105KBFNNNE"/>
-      <property name="Sheetname" value="Serial2USB"/>
-      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
-      <property name="ki_keywords" value="cap capacitor"/>
-      <property name="ki_fp_filters" value="C_*"/>
-      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
-      <tstamps>00000000-0000-0000-0000-000069223aba</tstamps>
-    </comp>
     <comp ref="C8">
-      <value>100nF</value>
+      <value>100nF 0402</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
         <field name="MNF1_URL">www.yageo.com</field>
@@ -363,7 +363,7 @@
       <tstamps>23c0e163-de6c-4fb7-81b1-d02406a4715f</tstamps>
     </comp>
     <comp ref="C9">
-      <value>100nF</value>
+      <value>100nF 0402</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
         <field name="MNF1_URL">www.yageo.com</field>
@@ -395,7 +395,7 @@
       <tstamps>00000000-0000-0000-0000-0000690e004d</tstamps>
     </comp>
     <comp ref="C10">
-      <value>100nF</value>
+      <value>100nF 0402</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
         <field name="MNF1_URL">www.yageo.com</field>
@@ -426,12 +426,44 @@
       <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
       <tstamps>2aac9d00-819f-4295-8333-1899a55b5fea</tstamps>
     </comp>
+    <comp ref="C14">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>857b15ed-0625-44b7-a9c2-b66eb4a84c00</tstamps>
+    </comp>
     <comp ref="J2">
       <value>USB_B_Mini</value>
-      <footprint>D-DMR025PM-D002:675031020</footprint>
+      <footprint>Wukong-Sun:675031020</footprint>
       <fields>
         <field name="MPN">675031020</field>
-        <field name="Footprint">D-DMR025PM-D002:675031020</field>
+        <field name="Footprint">Wukong-Sun:675031020</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -459,6 +491,26 @@
       <property name="Sheetfile" value="serial_usb.kicad_sch"/>
       <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
       <tstamps>b42321b2-fb74-419c-a017-1ba1f9c7d00f</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>SRV05-4</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</datasheet>
+      <description>ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</description>
+      <fields>
+        <field name="MPN">SRV05-4-P-T7</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</field>
+        <field name="Description">ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</field>
+      </fields>
+      <libsource lib="Power_Protection" part="SRV05-4" description="ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"/>
+      <property name="MPN" value="SRV05-4-P-T7"/>
+      <property name="Sheetname" value="Serial2USB"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="ESD protection diodes"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Serial2USB/" tstamps="/6289888a-60c5-4a7b-89f0-adafc2e08977/"/>
+      <tstamps>c5523267-01c7-454b-8143-082ede5c29bc</tstamps>
     </comp>
   </components>
   <libparts>
@@ -620,6 +672,28 @@
         <pin num="16" name="VCC" type="power_in"/>
       </pins>
     </libpart>
+    <libpart lib="Power_Protection" part="SRV05-4">
+      <description>ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</description>
+      <docs>http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SRV05-4</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</field>
+        <field name="Description">ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1" type="passive"/>
+        <pin num="2" name="VN" type="passive"/>
+        <pin num="3" name="IO2" type="passive"/>
+        <pin num="4" name="IO3" type="passive"/>
+        <pin num="5" name="VP" type="passive"/>
+        <pin num="6" name="IO4" type="passive"/>
+      </pins>
+    </libpart>
   </libparts>
   <libraries>
     <library logical="CH342K">
@@ -634,67 +708,77 @@
     <library logical="Interface_UART">
       <uri>/app/extensions/Library/symbols//Interface_UART.kicad_sym</uri>
     </library>
+    <library logical="Power_Protection">
+      <uri>/app/extensions/Library/symbols//Power_Protection.kicad_sym</uri>
+    </library>
   </libraries>
   <nets>
-    <net code="1" name="+5V" class="Default">
+    <net code="1" name="+3V3" class="Default">
       <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="VIO" pintype="passive"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
       <node ref="C5" pin="1" pintype="passive"/>
       <node ref="C6" pin="1" pintype="passive"/>
-      <node ref="C7" pin="1" pintype="passive"/>
       <node ref="C9" pin="1" pintype="passive"/>
       <node ref="J2" pin="1" pinfunction="VBUS" pintype="power_out"/>
       <node ref="U1" pin="16" pinfunction="VCC" pintype="power_in"/>
       <node ref="U2" pin="4" pinfunction="VDD5" pintype="power_in"/>
-      <node ref="U2" pin="7" pinfunction="VIO" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="VP" pintype="passive"/>
     </net>
-    <net code="2" name="/HOST_RX" class="Default">
+    <net code="3" name="/HOST_RX" class="Default">
       <node ref="J1" pin="3" pinfunction="3" pintype="passive"/>
       <node ref="U1" pin="14" pinfunction="T1OUT" pintype="output"/>
     </net>
-    <net code="3" name="/HOST_RX2" class="Default">
+    <net code="4" name="/HOST_RX2" class="Default">
       <node ref="J1" pin="16" pinfunction="P16" pintype="passive"/>
       <node ref="U1" pin="7" pinfunction="T2OUT" pintype="output"/>
     </net>
-    <net code="4" name="/HOST_TX" class="Default">
+    <net code="5" name="/HOST_TX" class="Default">
       <node ref="J1" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="U1" pin="13" pinfunction="R1IN" pintype="input"/>
     </net>
-    <net code="5" name="/HOST_TX2" class="Default">
+    <net code="6" name="/HOST_TX2" class="Default">
       <node ref="J1" pin="14" pinfunction="P14" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="R2IN" pintype="input"/>
     </net>
-    <net code="6" name="/RX" class="Default">
+    <net code="7" name="/RX" class="Default">
       <node ref="U1" pin="12" pinfunction="R1OUT" pintype="output"/>
       <node ref="U2" pin="9" pinfunction="RXD0" pintype="input"/>
     </net>
-    <net code="7" name="/RX2" class="Default">
+    <net code="8" name="/RX2" class="Default">
       <node ref="U1" pin="9" pinfunction="R2OUT" pintype="output"/>
       <node ref="U2" pin="6" pinfunction="RXD1" pintype="input"/>
     </net>
-    <net code="8" name="/Serial2USB/USB_D+" class="Default">
+    <net code="9" name="/Serial2USB/USB_D+" class="Default">
       <node ref="J2" pin="3" pinfunction="D+" pintype="bidirectional"/>
       <node ref="U2" pin="1" pinfunction="UD+" pintype="bidirectional"/>
+      <node ref="U3" pin="1" pinfunction="IO1" pintype="passive"/>
     </net>
-    <net code="9" name="/Serial2USB/USB_D-" class="Default">
+    <net code="10" name="/Serial2USB/USB_D-" class="Default">
       <node ref="J2" pin="2" pinfunction="D-" pintype="bidirectional"/>
       <node ref="U2" pin="2" pinfunction="UD-" pintype="bidirectional"/>
+      <node ref="U3" pin="6" pinfunction="IO4" pintype="passive"/>
     </net>
-    <net code="10" name="/TX" class="Default">
+    <net code="11" name="/TX" class="Default">
       <node ref="U1" pin="11" pinfunction="T1IN" pintype="input"/>
       <node ref="U2" pin="8" pinfunction="TXD0" pintype="output"/>
     </net>
-    <net code="11" name="/TX2" class="Default">
+    <net code="12" name="/TX2" class="Default">
       <node ref="U1" pin="10" pinfunction="T2IN" pintype="input"/>
       <node ref="U2" pin="5" pinfunction="TXD1" pintype="output"/>
     </net>
-    <net code="12" name="GND" class="Default">
+    <net code="13" name="GND" class="Default">
       <node ref="C10" pin="2" pintype="passive"/>
       <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
       <node ref="C3" pin="1" pintype="passive"/>
       <node ref="C4" pin="1" pintype="passive"/>
       <node ref="C5" pin="2" pintype="passive"/>
       <node ref="C6" pin="2" pintype="passive"/>
-      <node ref="C7" pin="2" pintype="passive"/>
       <node ref="C8" pin="2" pintype="passive"/>
       <node ref="C9" pin="2" pintype="passive"/>
       <node ref="J1" pin="7" pinfunction="7" pintype="passive"/>
@@ -703,93 +787,100 @@
       <node ref="U1" pin="15" pinfunction="GND" pintype="power_in"/>
       <node ref="U2" pin="11" pinfunction="GND" pintype="power_in"/>
       <node ref="U2" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="VN" pintype="passive"/>
     </net>
-    <net code="13" name="Net-(J1-P19)" class="Default">
+    <net code="14" name="Net-(J1-P19)" class="Default">
       <node ref="J1" pin="13" pinfunction="13" pintype="passive"/>
       <node ref="J1" pin="19" pinfunction="P19" pintype="passive"/>
     </net>
-    <net code="14" name="Net-(J1-P20)" class="Default">
+    <net code="15" name="Net-(J1-P20)" class="Default">
       <node ref="J1" pin="20" pinfunction="P20" pintype="passive"/>
       <node ref="J1" pin="6" pinfunction="6" pintype="passive"/>
       <node ref="J1" pin="8" pinfunction="8" pintype="passive"/>
     </net>
-    <net code="15" name="Net-(J1-Pad4)" class="Default">
+    <net code="16" name="Net-(J1-Pad4)" class="Default">
       <node ref="J1" pin="4" pinfunction="4" pintype="passive"/>
       <node ref="J1" pin="5" pinfunction="5" pintype="passive"/>
     </net>
-    <net code="16" name="Net-(J1-Pad11)" class="Default">
+    <net code="17" name="Net-(J1-Pad11)" class="Default">
       <node ref="J1" pin="11" pinfunction="11" pintype="passive"/>
       <node ref="J1" pin="12" pinfunction="12" pintype="passive"/>
     </net>
-    <net code="17" name="Net-(U1-C1+)" class="Default">
+    <net code="18" name="Net-(U1-C1+)" class="Default">
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="C1+" pintype="passive"/>
     </net>
-    <net code="18" name="Net-(U1-C1-)" class="Default">
+    <net code="19" name="Net-(U1-C1-)" class="Default">
       <node ref="C1" pin="1" pintype="passive"/>
       <node ref="U1" pin="3" pinfunction="C1-" pintype="passive"/>
     </net>
-    <net code="19" name="Net-(U1-C2+)" class="Default">
+    <net code="20" name="Net-(U1-C2+)" class="Default">
       <node ref="C2" pin="2" pintype="passive"/>
       <node ref="U1" pin="4" pinfunction="C2+" pintype="passive"/>
     </net>
-    <net code="20" name="Net-(U1-C2-)" class="Default">
+    <net code="21" name="Net-(U1-C2-)" class="Default">
       <node ref="C2" pin="1" pintype="passive"/>
       <node ref="U1" pin="5" pinfunction="C2-" pintype="passive"/>
     </net>
-    <net code="21" name="Net-(U1-VS+)" class="Default">
+    <net code="22" name="Net-(U1-VS+)" class="Default">
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="U1" pin="2" pinfunction="VS+" pintype="power_out"/>
     </net>
-    <net code="22" name="Net-(U1-VS-)" class="Default">
+    <net code="23" name="Net-(U1-VS-)" class="Default">
       <node ref="C4" pin="2" pintype="passive"/>
       <node ref="U1" pin="6" pinfunction="VS-" pintype="power_out"/>
     </net>
-    <net code="23" name="Net-(U2-V3)" class="Default">
+    <net code="24" name="Net-(U2-V3)" class="Default">
       <node ref="C8" pin="1" pintype="passive"/>
       <node ref="U2" pin="10" pinfunction="V3" pintype="passive"/>
     </net>
-    <net code="24" name="Shield" class="Default">
+    <net code="25" name="Shield" class="Default">
       <node ref="C11" pin="1" pintype="passive"/>
       <node ref="J1" pin="SH" pinfunction="SH" pintype="passive"/>
       <node ref="J2" pin="6" pinfunction="Shield" pintype="passive"/>
       <node ref="R1" pin="1" pintype="passive"/>
     </net>
-    <net code="25" name="unconnected-(J1-P15-Pad15)" class="Default">
+    <net code="26" name="unconnected-(J1-P15-Pad15)" class="Default">
       <node ref="J1" pin="15" pinfunction="P15" pintype="passive+no_connect"/>
     </net>
-    <net code="26" name="unconnected-(J1-P17-Pad17)" class="Default">
+    <net code="27" name="unconnected-(J1-P17-Pad17)" class="Default">
       <node ref="J1" pin="17" pinfunction="P17" pintype="passive+no_connect"/>
     </net>
-    <net code="27" name="unconnected-(J1-P18-Pad18)" class="Default">
+    <net code="28" name="unconnected-(J1-P18-Pad18)" class="Default">
       <node ref="J1" pin="18" pinfunction="P18" pintype="passive+no_connect"/>
     </net>
-    <net code="28" name="unconnected-(J1-P21-Pad21)" class="Default">
+    <net code="29" name="unconnected-(J1-P21-Pad21)" class="Default">
       <node ref="J1" pin="21" pinfunction="P21" pintype="passive+no_connect"/>
     </net>
-    <net code="29" name="unconnected-(J1-P22-Pad22)" class="Default">
+    <net code="30" name="unconnected-(J1-P22-Pad22)" class="Default">
       <node ref="J1" pin="22" pinfunction="P22" pintype="passive+no_connect"/>
     </net>
-    <net code="30" name="unconnected-(J1-P23-Pad23)" class="Default">
+    <net code="31" name="unconnected-(J1-P23-Pad23)" class="Default">
       <node ref="J1" pin="23" pinfunction="P23" pintype="passive+no_connect"/>
     </net>
-    <net code="31" name="unconnected-(J1-P24-Pad24)" class="Default">
+    <net code="32" name="unconnected-(J1-P24-Pad24)" class="Default">
       <node ref="J1" pin="24" pinfunction="P24" pintype="passive+no_connect"/>
     </net>
-    <net code="32" name="unconnected-(J1-P25-Pad25)" class="Default">
+    <net code="33" name="unconnected-(J1-P25-Pad25)" class="Default">
       <node ref="J1" pin="25" pinfunction="P25" pintype="passive+no_connect"/>
     </net>
-    <net code="33" name="unconnected-(J1-Pad1)" class="Default">
+    <net code="34" name="unconnected-(J1-Pad1)" class="Default">
       <node ref="J1" pin="1" pinfunction="1" pintype="passive+no_connect"/>
     </net>
-    <net code="34" name="unconnected-(J1-Pad9)" class="Default">
+    <net code="35" name="unconnected-(J1-Pad9)" class="Default">
       <node ref="J1" pin="9" pinfunction="9" pintype="passive+no_connect"/>
     </net>
-    <net code="35" name="unconnected-(J1-Pad10)" class="Default">
+    <net code="36" name="unconnected-(J1-Pad10)" class="Default">
       <node ref="J1" pin="10" pinfunction="10" pintype="passive+no_connect"/>
     </net>
-    <net code="36" name="unconnected-(J2-ID-Pad4)" class="Default">
+    <net code="37" name="unconnected-(J2-ID-Pad4)" class="Default">
       <node ref="J2" pin="4" pinfunction="ID" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U3-IO2-Pad3)" class="Default">
+      <node ref="U3" pin="3" pinfunction="IO2" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U3-IO3-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="IO3" pintype="passive+no_connect"/>
     </net>
   </nets>
 </export>
